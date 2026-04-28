@@ -1,0 +1,249 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "goldfish",
+      "price": "350",
+      "descrption": "The goldfish is a popular freshwater aquarium fish known for its vibrant orange, red, yellow, or white coloration and graceful swimming movements. Originating from East Asia, goldfish are a domesticated variety of the wild carp and have been bred for centuries for their beauty and unique shapes. They are hardy, adaptable, and can thrive in aquariums or outdoor ponds with proper care. Goldfish are peaceful in nature, making them suitable companions for other non-aggressive fish, and they can live for many years, sometimes even decades, under the right conditions.",
+      "image": "https://images.unsplash.com/photo-1646116926216-7368589dce9a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "quantity": "15"
+    },
+    {
+      "id": "2",
+      "name": "oscar",
+      "price": 550,
+      "descrption": "The Oscar fish (Astronotus ocellatus) is a large, intelligent, and colorful freshwater cichlid native to the slow-moving rivers and floodplains of South America, particularly the Amazon Basin. Known for its striking patterns in shades of orange, red, black, and sometimes albino white, the Oscar is a popular aquarium fish due to its vibrant appearance and engaging personality. They can grow up to 12–14 inches in captivity and are known for recognizing their owners, often interacting during feeding time. Oscars are territorial and can be aggressive, requiring a spacious tank with sturdy decorations and good water quality to thrive. Their inquisitive nature and strong presence make them a favorite among experienced fishkeepers.",
+      "image": "https://as1.ftcdn.net/v2/jpg/03/14/38/86/1000_F_314388689_7uAr6kW6yzBIicZk5KHqJnH43xsq1zqz.jpg",
+      "quantity": "20"
+    },
+    {
+      "id": "3",
+      "name": "koi",
+      "price": 550,
+      "descrption": "this is a fish",
+      "image": "https://images.unsplash.com/photo-1675652158039-2a0042216593?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "quantity": "20"
+    },
+    {
+      "id": "4",
+      "name": "betta",
+      "price": 550,
+      "descrption": "this is a fish",
+      "image": "https://images.unsplash.com/photo-1578507065211-1c4e99a5fd24?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "quantity": "20"
+    },
+    {
+      "id": "5",
+      "name": "clown fish",
+      "price": 5500,
+      "descrption": "this is a fish",
+      "image": "https://images.unsplash.com/photo-1535591273668-578e31182c4f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "quantity": "20"
+    },
+    {
+      "id": "6",
+      "name": "puffer fish",
+      "price": 550,
+      "descrption": "this is a fish",
+      "image": "https://images.unsplash.com/photo-1520990269335-9271441e202f?q=80&w=1148&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "quantity": "20"
+    },
+    {
+      "id": "ac03",
+      "name": "polar parrot",
+      "descrption": "good fis",
+      "price": 200,
+      "image": "https://www.cloningaquapets.com/cdn/shop/files/Untitleddesign-2024-08-29T184617.152.png?v=1724937424&width=1214",
+      "quantity": "20"
+    },
+    {
+      "id": "1f70",
+      "name": "Zebra fis",
+      "descrption": "nice fis",
+      "price": 100,
+      "image": "https://cdn.britannica.com/96/219196-050-9DD604F0/Zebra-Fish-Danio-Zebrafish.jpg",
+      "quantity": "20"
+    },
+    {
+      "id": "666c",
+      "name": "Geophagus",
+      "descrption": "Geophagus fish, often called “eartheaters,” are freshwater cichlids native to South America. They are known for their habit of sifting sand through their mouths to find food, giving them their name. Peaceful, colorful, and active, they make popular choices for large community aquariums.",
+      "price": 1000,
+      "image": "https://i.ytimg.com/vi/m4VcfJd2Y9Y/maxresdefault.jpg",
+      "quantity": "20"
+    }
+  ],
+  "users": [
+    {
+      "id": "1756665871282",
+      "username": "raman",
+      "email": "raman@gmail.com",
+      "phone": "1231231203",
+      "location": "Bhaktapur",
+      "birthday": "2000-03-23",
+      "password": "admin"
+    },
+    {
+      "id": "1756690703464",
+      "username": "pranish",
+      "email": "pranish@gmail.com",
+      "phone": "9813654113",
+      "location": "Lagankhel",
+      "birthday": "2004-04-11",
+      "password": "admin"
+    },
+    {
+      "id": "1756692399095",
+      "username": "saliv",
+      "email": "saliv@gmail.com",
+      "phone": "32112313",
+      "location": "Kritipur",
+      "birthday": "12004-02-12",
+      "password": "admin"
+    },
+    {
+      "id": "1756693363390",
+      "username": "admin",
+      "email": "admin@gmail.com",
+      "phone": "321321321",
+      "location": "Lagankhel",
+      "birthday": "2004-02-02",
+      "password": "admin",
+      "role": "admin"
+    },
+    {
+      "id": "1777341523739",
+      "username": "saliv",
+      "email": "saliv@gamil.com",
+      "phone": "987654210",
+      "location": "pangra",
+      "birthday": "2001-01-02",
+      "password": "saliv123"
+    }
+  ],
+  "order": [
+    {
+      "id": "1756691063837",
+      "username": "pranish",
+      "userId": "1756690703464",
+      "items": [
+        {
+          "id": "2",
+          "name": "oscar",
+          "price": 550,
+          "descrption": "The Oscar fish (Astronotus ocellatus) is a large, intelligent, and colorful freshwater cichlid native to the slow-moving rivers and floodplains of South America, particularly the Amazon Basin. Known for its striking patterns in shades of orange, red, black, and sometimes albino white, the Oscar is a popular aquarium fish due to its vibrant appearance and engaging personality. They can grow up to 12–14 inches in captivity and are known for recognizing their owners, often interacting during feeding time. Oscars are territorial and can be aggressive, requiring a spacious tank with sturdy decorations and good water quality to thrive. Their inquisitive nature and strong presence make them a favorite among experienced fishkeepers.",
+          "image": "https://as1.ftcdn.net/v2/jpg/03/14/38/86/1000_F_314388689_7uAr6kW6yzBIicZk5KHqJnH43xsq1zqz.jpg",
+          "quantity": 3,
+          "total": 1650
+        }
+      ],
+      "total": 1650,
+      "date": "2025-09-01T01:44:23.837Z",
+      "status": "completed"
+    },
+    {
+      "id": "1756691511063",
+      "username": "saliv",
+      "userId": null,
+      "items": [
+        {
+          "id": "1",
+          "name": "goldfish",
+          "price": 350,
+          "descrption": "The goldfish is a popular freshwater aquarium fish known for its vibrant orange, red, yellow, or white coloration and graceful swimming movements. Originating from East Asia, goldfish are a domesticated variety of the wild carp and have been bred for centuries for their beauty and unique shapes. They are hardy, adaptable, and can thrive in aquariums or outdoor ponds with proper care. Goldfish are peaceful in nature, making them suitable companions for other non-aggressive fish, and they can live for many years, sometimes even decades, under the right conditions.",
+          "image": "https://images.unsplash.com/photo-1646116926216-7368589dce9a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "quantity": 1,
+          "total": 350
+        }
+      ],
+      "total": 350,
+      "date": "2025-09-01T01:51:51.063Z",
+      "status": "completed"
+    },
+    {
+      "id": "1756692148631",
+      "username": "pranish",
+      "userId": "1756690703464",
+      "items": [
+        {
+          "id": "2",
+          "name": "oscar",
+          "price": 550,
+          "descrption": "The Oscar fish (Astronotus ocellatus) is a large, intelligent, and colorful freshwater cichlid native to the slow-moving rivers and floodplains of South America, particularly the Amazon Basin. Known for its striking patterns in shades of orange, red, black, and sometimes albino white, the Oscar is a popular aquarium fish due to its vibrant appearance and engaging personality. They can grow up to 12–14 inches in captivity and are known for recognizing their owners, often interacting during feeding time. Oscars are territorial and can be aggressive, requiring a spacious tank with sturdy decorations and good water quality to thrive. Their inquisitive nature and strong presence make them a favorite among experienced fishkeepers.",
+          "image": "https://as1.ftcdn.net/v2/jpg/03/14/38/86/1000_F_314388689_7uAr6kW6yzBIicZk5KHqJnH43xsq1zqz.jpg",
+          "quantity": 2,
+          "total": 1100
+        },
+        {
+          "id": "1",
+          "name": "goldfish",
+          "price": 350,
+          "descrption": "The goldfish is a popular freshwater aquarium fish known for its vibrant orange, red, yellow, or white coloration and graceful swimming movements. Originating from East Asia, goldfish are a domesticated variety of the wild carp and have been bred for centuries for their beauty and unique shapes. They are hardy, adaptable, and can thrive in aquariums or outdoor ponds with proper care. Goldfish are peaceful in nature, making them suitable companions for other non-aggressive fish, and they can live for many years, sometimes even decades, under the right conditions.",
+          "image": "https://images.unsplash.com/photo-1646116926216-7368589dce9a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "quantity": 1,
+          "total": 350
+        }
+      ],
+      "total": 1450,
+      "date": "2025-09-01T02:02:28.631Z",
+      "status": "completed"
+    },
+    {
+      "id": "1756693569988",
+      "username": "saliv",
+      "userId": "1756692399095",
+      "items": [
+        {
+          "id": "2",
+          "name": "oscar",
+          "price": 550,
+          "descrption": "The Oscar fish (Astronotus ocellatus) is a large, intelligent, and colorful freshwater cichlid native to the slow-moving rivers and floodplains of South America, particularly the Amazon Basin. Known for its striking patterns in shades of orange, red, black, and sometimes albino white, the Oscar is a popular aquarium fish due to its vibrant appearance and engaging personality. They can grow up to 12–14 inches in captivity and are known for recognizing their owners, often interacting during feeding time. Oscars are territorial and can be aggressive, requiring a spacious tank with sturdy decorations and good water quality to thrive. Their inquisitive nature and strong presence make them a favorite among experienced fishkeepers.",
+          "image": "https://as1.ftcdn.net/v2/jpg/03/14/38/86/1000_F_314388689_7uAr6kW6yzBIicZk5KHqJnH43xsq1zqz.jpg",
+          "quantity": 1,
+          "total": 550
+        }
+      ],
+      "total": 550,
+      "date": "2025-09-01T02:26:09.988Z",
+      "status": "completed"
+    },
+    {
+      "id": "1756693863452",
+      "username": "saliv",
+      "userId": "1756692399095",
+      "items": [
+        {
+          "id": "1",
+          "name": "goldfish",
+          "price": 350,
+          "descrption": "The goldfish is a popular freshwater aquarium fish known for its vibrant orange, red, yellow, or white coloration and graceful swimming movements. Originating from East Asia, goldfish are a domesticated variety of the wild carp and have been bred for centuries for their beauty and unique shapes. They are hardy, adaptable, and can thrive in aquariums or outdoor ponds with proper care. Goldfish are peaceful in nature, making them suitable companions for other non-aggressive fish, and they can live for many years, sometimes even decades, under the right conditions.",
+          "image": "https://images.unsplash.com/photo-1646116926216-7368589dce9a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "quantity": 1,
+          "total": 350
+        }
+      ],
+      "total": 350,
+      "date": "2025-09-01T02:31:03.452Z",
+      "status": "pending"
+    },
+    {
+      "id": "1756696500373",
+      "username": "saliv",
+      "userId": "1756692399095",
+      "items": [
+        {
+          "id": "1",
+          "name": "goldfish",
+          "price": 350,
+          "descrption": "The goldfish is a popular freshwater aquarium fish known for its vibrant orange, red, yellow, or white coloration and graceful swimming movements. Originating from East Asia, goldfish are a domesticated variety of the wild carp and have been bred for centuries for their beauty and unique shapes. They are hardy, adaptable, and can thrive in aquariums or outdoor ponds with proper care. Goldfish are peaceful in nature, making them suitable companions for other non-aggressive fish, and they can live for many years, sometimes even decades, under the right conditions.",
+          "image": "https://images.unsplash.com/photo-1646116926216-7368589dce9a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "quantity": 1,
+          "total": 350
+        }
+      ],
+      "total": 350,
+      "date": "2025-09-01T03:15:00.373Z",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+import React from "react";
+import AppLayout from "../layout/AppLayout";
+import { Navigate, NavLink } from "react-router-dom";
+import details from "../../../db.json";
+
+export default function Detail() {
+  return (
+    <AppLayout>
+      <div className="">
+        {details.map((detail) => (
+          <div
+            key={(detail.id = "1")}
+            className="main p-20 flex justify-between"
+          >
+            <div className="picture flex-7 flex flex-col">
+              <div className="main-image  flex-10 bg-amber-100">
+                <img src={detail.image} />
+              </div>
+              <div className="sub-image flex-2 "> sub image</div>
+            </div>
+            <div className="description flex-5 flex flex-col">
+              <div className="name flex-2 ">{detail.name}</div>
+              <div className="details flex-4  ">{detail.descrption}</div>
+              <div className="cost flex-2 ">{detail.price}</div>
+
+              <div className="cart flex-2">
+                <NavLink to={"/fishing/detail/cart"}>
+                  <button className="button cart text-white">
+                    add to cart
+                  </button>
+                </NavLink>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </AppLayout>
+  );
+}
