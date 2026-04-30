@@ -1,26 +1,21 @@
 import React from "react";
 import AdminLayout from "../../layout/AdminLayout";
-import Item from "../../sections/Item";
-import { NavLink } from "react-router-dom";
 import AdminItem from "./AdminItem";
 import PrimaryButton from "../../PrimaryButton";
+import { NavLink } from "react-router-dom";
 
 export default function Fish() {
   return (
-    <div>
-      <AdminLayout>
-        <div className="flex flex-col">
-          <h1 className="title flex "> Fishes</h1>
-          <div>
-            <AdminItem />
-            <div className="  flex py-5 justify-center">
-              <NavLink to={"/additem"}>
-                <PrimaryButton text="Add item" />
-              </NavLink>
-            </div>
-          </div>
+    <AdminLayout>
+      <div className="flex flex-col gap-4">
+        <h1 className="text-2xl font-bold text-white">Fishes</h1>
+        <AdminItem />
+        <div className="flex justify-center py-4">
+          <NavLink to={"/additem"}>
+            <PrimaryButton text="Add item" />
+          </NavLink>
         </div>
-      </AdminLayout>
-    </div>
+      </div>
+    </AdminLayout>
   );
 }

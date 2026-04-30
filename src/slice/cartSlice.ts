@@ -1,5 +1,5 @@
 import { createSlice, type PayloadAction } from "@reduxjs/toolkit";
-import type { Product } from "./itemTypes";
+import type { Product } from "../itemTypes";
 
 interface CartItem extends Product {
   quantity: number;
@@ -19,21 +19,19 @@ const cartSlice = createSlice({
   reducers: {
     addToCart: (state, action: PayloadAction<CartItem>) => {
       const existingItem = state.items.find(
-        (item) => item.id === action.payload.id
+        (item) => item.id === action.payload.id,
       );
 
       if (existingItem) {
-        // ✅ If item exists, increase qty and update total
         existingItem.quantity += action.payload.quantity;
         existingItem.total = existingItem.price * existingItem.quantity;
       } else {
-        // ✅ If new item, push it
         state.items.push(action.payload);
       }
     },
     removeFromCart(state, action: PayloadAction<number>) {
       state.items = state.items.filter(
-        (item) => Number(item.id) !== action.payload
+        (item) => Number(item.id) !== action.payload,
       );
     },
     clearCart(state) {
@@ -41,7 +39,7 @@ const cartSlice = createSlice({
     },
     updateQuantity: (
       state,
-      action: PayloadAction<{ id: string; qty: number }>
+      action: PayloadAction<{ id: string; qty: number }>,
     ) => {
       const item = state.items.find((item) => item.id === action.payload.id);
       if (item) {

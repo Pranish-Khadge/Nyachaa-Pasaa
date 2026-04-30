@@ -1,6 +1,10 @@
 import React, { useState } from "react";
 import AppLayout from "../layout/AppLayout";
-import { clearCart, removeFromCart, updateQuantity } from "../../cartSlice";
+import {
+  clearCart,
+  removeFromCart,
+  updateQuantity,
+} from "../../slice/cartSlice";
 import { useSelector } from "react-redux";
 import type { RootState } from "../../store";
 import { useDispatch } from "react-redux";
@@ -137,9 +141,9 @@ export default function Cart() {
                                       id: item.id,
                                       qty: Math.max(
                                         1,
-                                        (item.quantity ?? 1) - 1
+                                        (item.quantity ?? 1) - 1,
                                       ),
-                                    })
+                                    }),
                                   )
                                 }
                               >
@@ -155,7 +159,7 @@ export default function Cart() {
                                     updateQuantity({
                                       id: item.id,
                                       qty: (item.quantity ?? 1) + 1,
-                                    })
+                                    }),
                                   )
                                 }
                               >

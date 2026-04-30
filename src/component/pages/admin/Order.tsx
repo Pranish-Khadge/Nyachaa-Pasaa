@@ -71,7 +71,7 @@ export default function Orders() {
   // 🔹 Update status
   const updateStatus = async (
     orderId: number,
-    newStatus: "pending" | "completed" | "rejected"
+    newStatus: "pending" | "completed" | "rejected",
   ) => {
     try {
       await axios.patch(`http://localhost:5000/order/${orderId}`, {
@@ -81,7 +81,7 @@ export default function Orders() {
 
       // ✅ Optimistic update instead of full refetch
       setOrders((prev) =>
-        prev.map((o) => (o.id === orderId ? { ...o, status: newStatus } : o))
+        prev.map((o) => (o.id === orderId ? { ...o, status: newStatus } : o)),
       );
     } catch (error) {
       toast.error("Failed to update status");
@@ -91,7 +91,7 @@ export default function Orders() {
 
   return (
     <AdminLayout>
-      <div className="p-6">
+      <div className="">
         <h1 className="text-2xl font-bold mb-6 text-white">All Orders</h1>
 
         {orders.length === 0 ? (

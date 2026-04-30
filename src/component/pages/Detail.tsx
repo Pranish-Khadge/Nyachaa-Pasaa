@@ -2,9 +2,9 @@ import React, { useEffect, useState } from "react";
 import AppLayout from "../layout/AppLayout";
 import { useNavigate, useParams } from "react-router-dom";
 import { useDispatch } from "react-redux";
-import { addToCart } from "../../cartSlice";
+import { addToCart } from "../../slice/cartSlice";
 import { Heart, ShoppingCart } from "lucide-react";
-import { addToFavourite } from "../../favoriteSlice";
+import { addToFavourite } from "../../slice/favoriteSlice";
 import { toast } from "react-toastify";
 import FishingHead from "../sections/FishingHead";
 import { PiKeyReturn } from "react-icons/pi";
@@ -42,7 +42,7 @@ export default function Detail() {
         price: Number(data.price),
         quantity,
         total,
-      })
+      }),
     );
     setIsCart(true);
     setIsOpen(false);

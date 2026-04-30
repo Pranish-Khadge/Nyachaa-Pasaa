@@ -1,5 +1,5 @@
 import { createSlice, type PayloadAction } from "@reduxjs/toolkit";
-import type { Product } from "./itemTypes";
+import type { Product } from "../itemTypes";
 
 type FavouriteState = {
   items: Product[];
@@ -18,7 +18,7 @@ const favoutireSlice = createSlice({
     },
     removeFromFavourite(state, action: PayloadAction<number>) {
       state.items = state.items.filter(
-        (item) => Number(item.id) !== action.payload
+        (item) => Number(item.id) !== action.payload,
       );
     },
     clearFavourite(state) {

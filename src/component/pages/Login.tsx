@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
 import { useDispatch } from "react-redux";
-import { loginUser } from "../../userSlice";
+import { loginUser } from "../../slice/userSlice";
 import AppLayout from "../layout/AppLayout";
 
 export default function Login() {

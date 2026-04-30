@@ -1,5 +1,5 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
-import "./App.css";
+
 import Community from "./component/pages/Community";
 import Profile from "./component/pages/Profile";
 import Home from "./component/pages/Home";
@@ -21,6 +21,7 @@ import Register from "./component/pages/Register";
 import UserForm from "./component/pages/admin/UserForm";
 import AdminRoute from "./AdminRoute";
 import Orders from "./component/pages/admin/Order";
+import Setting from "./component/pages/admin/Setting/Setting";
 
 function App() {
   return (
@@ -46,6 +47,7 @@ function App() {
           <Route path="/admin/vendor" element={<Vendor />} />
           <Route path="/admin/fish/detail" element={<AdminDetail />} />
           <Route path="/admin/order" element={<Orders />} />
+          <Route path="/admin/setting" element={<Setting />} />
 
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />

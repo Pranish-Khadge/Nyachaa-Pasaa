@@ -3,7 +3,7 @@ import AppLayout from "../layout/AppLayout";
 import { useSelector } from "react-redux";
 import { useDispatch } from "react-redux";
 import type { RootState } from "../../store";
-import { removeFromFavourite, clearFavourite } from "../../favoriteSlice";
+import { removeFromFavourite, clearFavourite } from "../../slice/favoriteSlice";
 import type { Product } from "../../itemTypes";
 
 import { toast } from "react-toastify";
